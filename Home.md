@@ -2,4 +2,5 @@
 
 ### Table of contents
 * [[Introduction|Meta Level Control technique for Anytime Algorithms]]
-* [[Variables used in the library|Variables]]
+* [[Variables explained|Variables]]
+* [[Functions explained|Functions]]

@@ -2,6 +2,7 @@
 
 ### Table of contents
 * [[Introduction|Meta Level Control technique for Anytime Algorithms]]
+* [[Project Structure|Project Structure]]
 * [[Variables explained|Variables]]
 * [[Functions explained|Functions]]
 * [[Program flow Explained|Program flow]]

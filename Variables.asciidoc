@@ -1,0 +1,10 @@
+## Class variables
+* intrinsic_value_multiplier : Multiplier for intrinsic values, which specifies the degree of importance of solution quality.
+* time_cost_multiplier : Multiplier for time cost, which specifies the degree of importance of time incurred.
+* time_duration : Time duration till which the anytime algorithm is expected to run in the worst case scenario.
+* num_of_steps : Number of time steps present in the life expectancy of the anytime algorithm.
+* stopping_point : The optimal stopping point where desirable trade off between quality and time cost exists.
+* qualities : The quality of the solution provided by the anytime algorithm in that particular time step.
+* utility : 
+* current_utility : The utility of the solution at the current time step
+* next_utility : The projected utility of the solution at the time step which follows the current time step.

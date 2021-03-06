@@ -1,22 +1,22 @@
 ```
 
-    #Instantiating the MetaLevelControl class
-    MLC = MetaLevelControl()
-    MLC.setMultipliers(intrinsic_value_multiplier, time_cost_multiplier)
-    MLC.setStepInfo(time_duration, num_of_steps)
+#Instantiating the MetaLevelControl class
+MLC = MetaLevelControl()
+MLC.setMultipliers(intrinsic_value_multiplier, time_cost_multiplier)
+MLC.setStepInfo(time_duration, num_of_steps)
 
-    model = lambda x, a, b, c: a * np.arctan(x + b) + c
+model = lambda x, a, b, c: a * np.arctan(x + b) + c
 
-    #Simulating online anytime kmeans where each time step will have solution qualities from 0 to t time.  
-    for i in range(time_duration):
-        qualities_in_each_time_frame = qualities[0:i]
+#Simulating online anytime kmeans where each time step will have solution qualities from 0 to t time.  
+for i in range(time_duration):
+   qualities_in_each_time_frame = qualities[0:i]
 
-        #Myopic stopping condition
-        myopic_stopping_point, utility, condition = MLC.fit(qualities_in_each_time_frame, model)
-        print(condition)
-        if condition == True:
-            print(myopic_stopping_point, utility)
-            break
+   #Myopic stopping condition
+   myopic_stopping_point, utility, condition = MLC.fit(qualities_in_each_time_frame, model)
+   print(condition)
+   if condition == True:
+       print(myopic_stopping_point, utility)
+       break
 ```
 
 ## Steps breakdown

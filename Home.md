@@ -6,3 +6,4 @@
 * [[Variables explained|Variables]]
 * [[Functions explained|Functions]]
 * [[Program flow Explained|Program flow]]
+* [[Usage|Usage]]

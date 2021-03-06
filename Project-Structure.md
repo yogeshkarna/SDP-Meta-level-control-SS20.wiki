@@ -5,4 +5,4 @@ Plots of performance profile of the solution at the optimal stopping point of th
 ## MLC.py
 The python class for meta-level control functionality
 ## sample_test.py
-An example implementation of our MLC class where meta-level control technique is applied on the Anytime K-Means algorithm to find the optimal stopping point.
+An example usage of our MLC class where meta-level control technique is applied on the Anytime K-Means algorithm to find the optimal stopping point.

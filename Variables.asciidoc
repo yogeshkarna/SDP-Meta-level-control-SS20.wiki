@@ -1,4 +1,4 @@
-## Class variables
+## Variables used in MLC class
 
 ### intrinsic_value_multiplier : 
 Multiplier for intrinsic values, which specifies the degree of importance of solution quality.
@@ -19,6 +19,7 @@ The optimal stopping point where desirable trade off between quality and time co
 The quality of the solution provided by the anytime algorithm in that particular time step.
 
 ### utility : 
+The projected utilities of solutions at each time step.
 
 ### current_utility : 
 The utility of the solution at the current time step

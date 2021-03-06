@@ -1,5 +1,5 @@
 ## Data folder
-Our dataset which is composed of the quality of the solutions provided by the anytime algorithm in each time step in json format.
+Our dataset is composed of the quality of the solutions provided by the anytime algorithm in each time step in json format.
 ## Plots folder
 Plots of performance profile of the solution at the optimal stopping point of the anytime algorithm given by the meta-level control.
 ## MLC.py
